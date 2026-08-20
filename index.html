@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pâtisserie artisanale - Gâteaux traditionnels et modernes, faits maison avec passion. Livraison partout en Algérie.">
+    <meta name="keywords" content="pâtisserie, gâteaux, artisanal, Algérie, mariage, anniversaire, gâteau traditionnel">
+    <meta name="author" content="Pâtisserie Royale">
+    <meta property="og:title" content="Pâtisserie Royale - Gâteaux Artisanaux">
+    <meta property="og:description" content="Découvrez nos gâteaux artisanaux faits avec passion">
+    <meta property="og:type" content="website">
+    <title data-fr="Pâtisserie Royale | Gâteaux Artisanaux" data-ar="حلويات رويال | كيك منزلي">Pâtisserie Royale | Gâteaux Artisanaux</title>
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&family=Cairo:wght@300;400;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- =================== LOADER =================== -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-cake">
+                <div class="cake-layer"></div>
+                <div class="cake-layer"></div>
+                <div class="cake-layer"></div>
+            </div>
+            <p data-fr="Préparation en cours..." data-ar="جارٍ التحضير...">Préparation en cours...</p>
+        </div>
+    </div>
+
+    <!-- =================== HEADER =================== -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                <div class="logo-text">
+                    <span class="logo-name" data-fr="Pâtisserie Royale" data-ar="حلويات رويال">Pâtisserie Royale</span>
+                    <span class="logo-tagline" data-fr="Artisanale depuis 1995" data-ar="منذ 1995">Artisanale depuis 1995</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link" data-fr="Accueil" data-ar="الرئيسية">Accueil</a></li>
+                    <li><a href="#about" class="nav-link" data-fr="À propos" data-ar="من نحن">À propos</a></li>
+                    <li><a href="#services" class="nav-link" data-fr="Services" data-ar="خدماتنا">Services</a></li>
+                    <li><a href="#menu" class="nav-link" data-fr="Menu" data-ar="القائمة">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link" data-fr="Galerie" data-ar="معرض الصور">Galerie</a></li>
+                    <li><a href="#testimonials" class="nav-link" data-fr="Avis" data-ar="آراء العملاء">Avis</a></li>
+                    <li><a href="#contact" class="nav-link" data-fr="Contact" data-ar="اتصل بنا">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Changer de langue">
+                    <i class="fas fa-language"></i>
+                    <span id="langLabel">AR</span>
+                </button>
+                <button class="cart-btn" id="cartBtn" aria-label="Panier">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =================== HERO =================== -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+                <source src="hero-video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <span class="hero-subtitle" data-aos="fade-down" data-fr="★ Pâtisserie Fine & Tradition ★" data-ar="★ حلويات فاخرة وتقليدية ★">★ Pâtisserie Fine & Tradition ★</span>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                <span class="hero-title-script" data-fr="L'Art du" data-ar="فنّ">L'Art du</span>
+                <span class="hero-title-main" data-fr="Gâteau Parfait" data-ar="الكعك المثالي">Gâteau Parfait</span>
+            </h1>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="400" data-fr="Créations artisanales pour vos moments précieux. Saveurs authentiques, designs élégants, ingrédients premium." data-ar="إبداعات يدوية لمناسباتكم الثمينة. نكهات أصيلة، تصاميم أنيقة، ومكونات فاخرة.">Créations artisanales pour vos moments précieux. Saveurs authentiques, designs élégants, ingrédients premium.</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                <a href="#menu" class="btn btn-primary">
+                    <span data-fr="Découvrir le Menu" data-ar="اكتشف القائمة">Découvrir le Menu</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="https://wa.me/213XXXXXXXXX?text=Bonjour%20je%20souhaite%20commander" target="_blank" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-fr="Commander" data-ar="اطلب الآن">Commander</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-scroll" data-aos="fade-up" data-aos-delay="800">
+            <span data-fr="Faites défiler" data-ar="مرر للأسفل">Faites défiler</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== ABOUT =================== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images" data-aos="fade-right">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&q=80" alt="Notre pâtisserie">
+                    </div>
+                    <div class="about-img-small">
+                        <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=400&q=80" alt="Pâtisserie">
+                    </div>
+                    <div class="about-badge">
+                        <span class="badge-number">28+</span>
+                        <span class="badge-text" data-fr="Années d'expérience" data-ar="سنة خبرة">Années d'expérience</span>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-subtitle" data-fr="À propos de nous" data-ar="من نحن">À propos de nous</span>
+                    <h2 class="section-title" data-fr="Une Histoire de Passion &amp; Saveurs" data-ar="قصة شغف ونكهات">Une Histoire de Passion &amp; Saveurs</h2>
+                    <p class="about-text" data-fr="Depuis 1995, notre famille perpétue la tradition de la pâtisserie artisanale algérienne. Chaque gâteau est une œuvre d'art créée avec passion, des ingrédients soigneusement sélectionnés et un savoir-faire transmis de génération en génération." data-ar="منذ عام 1995، تواصل عائلتنا إرث صناعة الحلويات الجزائرية التقليدية. كل كعكة هي تحفة فنية مصنوعة بشغف، ومكونات مختارة بعناية، وحرفية توارثتها الأجيال.">Depuis 1995, notre famille perpétue la tradition de la pâtisserie artisanale algérienne. Chaque gâteau est une œuvre d'art créée avec passion, des ingrédients soigneusement sélectionnés et un savoir-faire transmis de génération en génération.</p>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-award"></i>
+                            <h4 data-fr="Qualité Premium" data-ar="جودة فاخرة">Qualité Premium</h4>
+                            <p data-fr="Ingrédients naturels" data-ar="مكونات طبيعية">Ingrédients naturels</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-truck"></i>
+                            <h4 data-fr="Livraison" data-ar="توصيل">Livraison</h4>
+                            <p data-fr="Partout en Algérie" data-ar="في كل الجزائر">Partout en Algérie</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <h4 data-fr="Fait Maison" data-ar="صناعة يدوية">Fait Maison</h4>
+                            <p data-fr="Avec amour" data-ar="بالحب">Avec amour</p>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-outline">
+                        <span data-fr="En savoir plus" data-ar="اعرف المزيد">En savoir plus</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== SERVICES =================== -->
+    <section class="services section" id="services">
+        <div class="parallax-bg" data-parallax="0.3"></div>
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle" data-fr="Nos Services" data-ar="خدماتنا">Nos Services</span>
+                <h2 class="section-title" data-fr="Pour Toutes Vos Occasions" data-ar="لكل مناسباتكم">Pour Toutes Vos Occasions</h2>
+                <p class="section-desc" data-fr="Des créations sur-mesure pour sublimer vos moments les plus précieux" data-ar="إبداعات مصممة خصيصاً لتجعل مناسباتكم أجمل">Des créations sur-mesure pour sublimer vos moments les plus précieux</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3 data-fr="Mariages" data-ar="حفلات الزفاف">Mariages</h3>
+                    <p data-fr="Pièces montées élégantes et gâteaux de mariage personnalisés pour le plus beau jour." data-ar="كعكات زفاف أنيقة ومخصصة ليومكم المميز.">Pièces montées élégantes et gâteaux de mariage personnalisés pour le plus beau jour.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3 data-fr="Anniversaires" data-ar="أعياد الميلاد">Anniversaires</h3>
+                    <p data-fr="Gâteaux thématiques pour petits et grands, avec décors personnalisés." data-ar="كعكات مواضيعية للصغار والكبار، بديكورات مخصصة.">Gâteaux thématiques pour petits et grands, avec décors personnalisés.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <h3 data-fr="Fêtes Traditionnelles" data-ar="المناسبات الدينية">Fêtes Traditionnelles</h3>
+                    <p data-fr="Gâteaux pour l'Aïd, Mouled, et toutes les célébrations religieuses." data-ar="كعكات للعيد والمولد وكل المناسبات الدينية.">Gâteaux pour l'Aïd, Mouled, et toutes les célébrations religieuses.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 data-fr="Événements Pro" data-ar="المناسبات المهنية">Événements Pro</h3>
+                    <p data-fr="Pâtisseries fines et gâteaux corporate pour vos séminaires et lancements." data-ar="حلويات فاخرة وكعكات للشركات لندواتكم وإطلاقاتكم.">Pâtisseries fines et gâteaux corporate pour vos séminaires et lancements.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <h3 data-fr="Pâtisseries" data-ar="المعجنات">Pâtisseries</h3>
+                    <p data-fr="Tartes, éclairs, macarons, et autres douceurs pour vos pauses gourmandes." data-ar="تارت، إكلير، ماكرون، وغيرها من الحلويات لاستراحاتكم.">Tartes, éclairs, macarons, et autres douceurs pour vos pauses gourmandes.</p>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 data-fr="Créations Sur-Mesure" data-ar="إبداعات مخصصة">Créations Sur-Mesure</h3>
+                    <p data-fr="Donnez vie à vos idées les plus originales. Tout est possible !" data-ar="حققوا أفكاركم الأكثر أصالة. كل شيء ممكن!">Donnez vie à vos idées les plus originales. Tout est possible !</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== MENU / SHOP =================== -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle" data-fr="Notre Carte" data-ar="قائمتنا">Notre Carte</span>
+                <h2 class="section-title" data-fr="Nos Délices Artisanaux" data-ar="حلوياتنا المنزلية">Nos Délices Artisanaux</h2>
+                <p class="section-desc" data-fr="Cliquez sur 'Ajouter' pour composer votre commande, puis envoyez via WhatsApp" data-ar="اضغط على 'أضف' لتكوين طلبك، ثم أرسله عبر واتساب">Cliquez sur 'Ajouter' pour composer votre commande, puis envoyez via WhatsApp</p>
+            </div>
+
+            <!-- Filtres -->
+            <div class="menu-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all" data-fr="Tout" data-ar="الكل">Tout</button>
+                <button class="filter-btn" data-filter="traditionnel" data-fr="Traditionnels" data-ar="تقليدي">Traditionnels</button>
+                <button class="filter-btn" data-filter="moderne" data-fr="Modernes" data-ar="عصري">Modernes</button>
+                <button class="filter-btn" data-filter="wedding" data-fr="Mariage" data-ar="زفاف">Mariage</button>
+                <button class="filter-btn" data-filter="patisserie" data-fr="Pâtisseries" data-ar="معجنات">Pâtisseries</button>
+            </div>
+
+            <!-- Grille produits -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Produits injectés par JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== PARALLAX BANNER =================== -->
+    <section class="parallax-banner" id="parallaxBanner">
+        <div class="parallax-bg-banner" data-parallax="0.4"></div>
+        <div class="container">
+            <div class="parallax-content" data-aos="zoom-in">
+                <h2 data-fr="Une Touche Sucrée Pour Vos Événements" data-ar="لمسة حلوة لمناسباتكم">Une Touche Sucrée Pour Vos Événements</h2>
+                <p data-fr="Réservez dès maintenant et profitez d'une remise de 10% sur votre première commande" data-ar="احجز الآن واستمتع بخصم 10% على طلبك الأول">Réservez dès maintenant et profitez d'une remise de 10% sur votre première commande</p>
+                <a href="https://wa.me/213XXXXXXXXX?text=Bonjour%20je%20souhaite%20réserver" target="_blank" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-fr="Réserver maintenant" data-ar="احجز الآن">Réserver maintenant</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== GALLERY =================== -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle" data-fr="Notre Galerie" data-ar="معرض الصور">Notre Galerie</span>
+                <h2 class="section-title" data-fr="Nos Créations en Images" data-ar="إبداعاتنا في صور">Nos Créations en Images</h2>
+                <p class="section-desc" data-fr="Découvrez quelques-unes de nos plus belles réalisations" data-ar="اكتشفوا بعضاً من أجمل إبداعاتنا">Découvrez quelques-unes de nos plus belles réalisations</p>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-aos="zoom-in" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=600&q=80" alt="Gâteau mariage">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100" data-category="birthday">
+                    <img src="https://images.unsplash.com/photo-1557925923-cd4648e211a0?w=600&q=80" alt="Gâteau anniversaire">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200" data-category="traditionnel">
+                    <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600&q=80" alt="Pâtisserie traditionnelle">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300" data-category="patisserie">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="Macarons">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&q=80" alt="Pièce montée">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500" data-category="moderne">
+                    <img src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?w=600&q=80" alt="Gâteau moderne">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600" data-category="traditionnel">
+                    <img src="https://images.unsplash.com/photo-1607478900766-efe13248b125?w=600&q=80" alt="Baklava">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="700" data-category="patisserie">
+                    <img src="https://images.unsplash.com/photo-1612203985729-70726954388c?w=600&q=80" alt="Éclairs">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== TESTIMONIALS =================== -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle" data-fr="Témoignages" data-ar="شهادات العملاء">Témoignages</span>
+                <h2 class="section-title" data-fr="Ce Que Disent Nos Clients" data-ar="ماذا يقول عملاؤنا">Ce Que Disent Nos Clients</h2>
+            </div>
+
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card" data-aos="fade-up">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-fr="&ldquo;Le gâteau de mariage était absolument parfait ! Tous nos invités en parlent encore. Merci pour ce moment magique.&rdquo;" data-ar="&ldquo;كعكة الزفاف كانت مثالية بكل المقاييس! جميع ضيوفنا ما زالوا يتحدثون عنها. شكراً لهذه اللحظة السحرية.&rdquo;">&ldquo;Le gâteau de mariage était absolument parfait ! Tous nos invités en parlent encore. Merci pour ce moment magique.&rdquo;</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=1" alt="Client">
+                        <div>
+                            <h4>Amina B.</h4>
+                            <span data-fr="Mariage - Alger" data-ar="زفاف - الجزائر">Mariage - Alger</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-fr="&ldquo;Service impeccable et goût exceptionnel. Les pâtisseries sont fines et délicates. Je recommande à 100% !&rdquo;" data-ar="&ldquo;خدمة لا تشوبها شائبة وطعم استثنائي. المعجنات رقيقة ولذيذة. أنصح بهم 100%!&rdquo;">&ldquo;Service impeccable et goût exceptionnel. Les pâtisseries sont fines et délicates. Je recommande à 100% !&rdquo;</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="Client">
+                        <div>
+                            <h4>Karim M.</h4>
+                            <span data-fr="Événement - Oran" data-ar="مناسبة - وهران">Événement - Oran</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-fr="&ldquo;Pour l'Aïd, j'ai commandé des gâteaux traditionnels algériens. Un vrai délice ! Toute la famille a adoré.&rdquo;" data-ar="&ldquo;للعيد، طلبت كعكات تقليدية جزائرية. لذة حقيقية! كل العائلة أحبتها.&rdquo;">&ldquo;Pour l'Aïd, j'ai commandé des gâteaux traditionnels algériens. Un vrai délice ! Toute la famille a adoré.&rdquo;</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=5" alt="Client">
+                        <div>
+                            <h4>Soraya K.</h4>
+                            <span data-fr="Fête de l'Aïd - Constantine" data-ar="عيد - قسنطينة">Fête de l'Aïd - Constantine</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-fr="&ldquo;Ma fille a eu le plus beau gâteau d'anniversaire qu'on puisse imaginer. Qualité, goût, présentation : tout est parfait.&rdquo;" data-ar="&ldquo;حصلت ابنتي على أجمل كعكة عيد ميلاد يمكن تخيلها. الجودة، الطعم، التقديم: كل شيء مثالي.&rdquo;">&ldquo;Ma fille a eu le plus beau gâteau d'anniversaire qu'on puisse imaginer. Qualité, goût, présentation : tout est parfait.&rdquo;</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/100?img=9" alt="Client">
+                        <div>
+                            <h4>Lina R.</h4>
+                            <span data-fr="Anniversaire - Blida" data-ar="عيد ميلاد - البليدة">Anniversaire - Blida</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <button class="slider-btn" id="prevTestimonial" aria-label="Précédent"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots" id="sliderDots"></div>
+                <button class="slider-btn" id="nextTestimonial" aria-label="Suivant"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== CONTACT & MAP =================== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle" data-fr="Nous Contacter" data-ar="اتصل بنا">Nous Contacter</span>
+                <h2 class="section-title" data-fr="Venez Nous Rendre Visite" data-ar="تفضلوا بزيارتنا">Venez Nous Rendre Visite</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4 data-fr="Adresse" data-ar="العنوان">Adresse</h4>
+                            <p data-fr="Rue Didouche Mourad, Alger Centre, Algérie" data-ar="شارع ديدوش مراد، الجزائر الوسطى، الجزائر">Rue Didouche Mourad, Alger Centre, Algérie</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4 data-fr="Téléphone" data-ar="الهاتف">Téléphone</h4>
+                            <p><a href="tel:+213XXXXXXXXX">+213 XX XX XX XX</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/213XXXXXXXXX" target="_blank">+213 XX XX XX XX</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 data-fr="Horaires" data-ar="ساعات العمل">Horaires</h4>
+                            <p data-fr="Lun - Sam : 08h00 - 20h00" data-ar="الإثنين - السبت: 08:00 - 20:00">Lun - Sam : 08h00 - 20h00</p>
+                            <p data-fr="Dimanche : 09h00 - 14h00" data-ar="الأحد: 09:00 - 14:00">Dimanche : 09h00 - 14h00</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-buttons">
+                        <a href="https://wa.me/213XXXXXXXXX" target="_blank" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-fr="Discuter sur WhatsApp" data-ar="تحدث عبر واتساب">Discuter sur WhatsApp</span>
+                        </a>
+                        <a href="https://chat.whatsapp.com/XXXXXXXXXXXXXXXXX" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-users"></i>
+                            <span data-fr="Rejoindre le groupe" data-ar="انضم للمجموعة">Rejoindre le groupe</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-map" data-aos="fade-left">
+                    <div class="map-badge" id="openStatusBadge">
+                        <span class="status-dot"></span>
+                        <span id="statusText" data-fr="Ouvert maintenant" data-ar="مفتوح الآن">Ouvert maintenant</span>
+                    </div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3197.123456789!2d3.0588!3d36.7538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDQ1JzEzLjciTiAzwrAwMyczMy43IkU!5e0!3m2!1sfr!2sdz!4v1234567890"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Google Maps - Notre localisation">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== FOOTER =================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span data-fr="Pâtisserie Royale" data-ar="حلويات رويال">Pâtisserie Royale</span>
+                    </div>
+                    <p data-fr="L'art de la pâtisserie artisanale depuis 1995. Des créations uniques pour des moments uniques." data-ar="فن صناعة الحلويات المنزلية منذ 1995. إبداعات فريدة لمناسبات فريدة.">L'art de la pâtisserie artisanale depuis 1995. Des créations uniques pour des moments uniques.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-fr="Navigation" data-ar="التنقل">Navigation</h4>
+                    <ul>
+                        <li><a href="#home" data-fr="Accueil" data-ar="الرئيسية">Accueil</a></li>
+                        <li><a href="#about" data-fr="À propos" data-ar="من نحن">À propos</a></li>
+                        <li><a href="#menu" data-fr="Menu" data-ar="القائمة">Menu</a></li>
+                        <li><a href="#gallery" data-fr="Galerie" data-ar="معرض الصور">Galerie</a></li>
+                        <li><a href="#contact" data-fr="Contact" data-ar="اتصل بنا">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-fr="Services" data-ar="خدماتنا">Services</h4>
+                    <ul>
+                        <li><a href="#services" data-fr="Mariages" data-ar="حفلات الزفاف">Mariages</a></li>
+                        <li><a href="#services" data-fr="Anniversaires" data-ar="أعياد الميلاد">Anniversaires</a></li>
+                        <li><a href="#services" data-fr="Fêtes religieuses" data-ar="المناسبات الدينية">Fêtes religieuses</a></li>
+                        <li><a href="#services" data-fr="Pâtisseries" data-ar="المعجنات">Pâtisseries</a></li>
+                        <li><a href="#services" data-fr="Sur-mesure" data-ar="حسب الطلب">Sur-mesure</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-fr="Contact" data-ar="اتصل بنا">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-fr="Alger Centre, Algérie" data-ar="الجزائر الوسطى، الجزائر">Alger Centre, Algérie</span></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+213XXXXXXXXX">+213 XX XX XX XX</a></li>
+                        <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/213XXXXXXXXX" target="_blank">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="legal-info">
+                    <span>RC: 16/00-XXXXXXXX</span>
+                    <span>NIF: 001616XXXXXXXX</span>
+                    <span>NIS: 001616XXXXXX</span>
+                </div>
+                <p>&copy; <span id="year"></span> <span data-fr="Pâtisserie Royale. Tous droits réservés." data-ar="حلويات رويال. جميع الحقوق محفوظة.">Pâtisserie Royale. Tous droits réservés.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =================== WHATSAPP FLOAT =================== -->
+    <a href="https://wa.me/213XXXXXXXXX?text=Bonjour%20je%20souhaite%20commander" target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-pulse"></span>
+    </a>
+
+    <!-- =================== CART SIDEBAR =================== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>
+                <i class="fas fa-shopping-bag"></i>
+                <span data-fr="Votre Panier" data-ar="سلة التسوق">Votre Panier</span>
+            </h3>
+            <button class="cart-close" id="cartClose" aria-label="Fermer">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <!-- Items injectés par JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span data-fr="Total" data-ar="المجموع">Total</span>
+                <span id="cartTotal">0 DA</span>
+            </div>
+            <button class="btn btn-whatsapp btn-block" id="checkoutBtn">
+                <i class="fab fa-whatsapp"></i>
+                <span data-fr="Commander via WhatsApp" data-ar="اطلب عبر واتساب">Commander via WhatsApp</span>
+            </button>
+            <button class="btn btn-outline btn-block" id="clearCart">
+                <i class="fas fa-trash"></i>
+                <span data-fr="Vider le panier" data-ar="إفراغ السلة">Vider le panier</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- =================== CHECKOUT MODAL =================== -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-overlay" data-close-modal></div>
+        <div class="modal-content">
+            <button class="modal-close" data-close-modal aria-label="Fermer">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3 data-fr="Finaliser la commande" data-ar="إتمام الطلب">Finaliser la commande</h3>
+            <form id="checkoutForm" class="checkout-form">
+                <div class="form-group">
+                    <label data-fr="Nom complet" data-ar="الاسم الكامل">Nom complet</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label data-fr="Téléphone" data-ar="الهاتف">Téléphone</label>
+                    <input type="tel" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label data-fr="Adresse (Wilaya, Commune)" data-ar="العنوان (الولاية، البلدية)">Adresse (Wilaya, Commune)</label>
+                    <input type="text" name="address" required>
+                </div>
+                <div class="form-group">
+                    <label data-fr="Date de livraison souhaitée" data-ar="تاريخ التسليم المطلوب">Date de livraison souhaitée</label>
+                    <input type="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label data-fr="Notes / Instructions" data-ar="ملاحظات / تعليمات">Notes / Instructions</label>
+                    <textarea name="notes" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-whatsapp btn-block">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-fr="Envoyer la commande" data-ar="إرسال الطلب">Envoyer la commande</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- =================== LIGHTBOX =================== -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Précédent">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Suivant">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <img src="" alt="" id="lightboxImg">
+        <p class="lightbox-counter" id="lightboxCounter"></p>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
